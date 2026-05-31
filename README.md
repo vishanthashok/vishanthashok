@@ -20,11 +20,7 @@
 
 ---
 
-sophomore at UT Austin studying economics. i spend most of my time thinking about markets, building financial models, and figuring out where AI actually fits into capital markets (not just as a buzzword).
-
-i've interned across four corners of finance — private equity, hedge funds, real estate — so i have a pretty good sense of how different parts of the industry actually work. i'm not trying to be everything at once. i just find deals genuinely interesting.
-
-when i'm not doing finance stuff, i'm either on a trail somewhere, writing on substack, or deeply in a boba shop. all three are equally important to me.
+junior @ ut austin. interested in product/ops/fintech. 
 
 ---
 
@@ -51,25 +47,22 @@ i've had the chance to work at some interesting places. here's what actually stu
 
 **Evermount Partners** — _digital infrastructure PE_
 
-this is where i got obsessed with data centers. built out a benchmarking model across 15+ public comps, tracked hyperscaler capex trends, and ended up writing a full market intelligence piece on AI-driven demand. i learned how to translate macro narratives into actual investment theses.
+built out a benchmarking model across 15+ public comps, tracked hyperscaler capex trends, and ended up writing a full market intelligence piece on AI-driven demand. i learned how to translate macro narratives into actual investment theses.
 
 <br/>
 
 **PNTHR Funds** — _long/short equity hedge fund_
 
-wrote over 30 investment memos here. pitched 5 ideas directly to partners. also got frustrated enough with the manual data workflow that i automated most of it in Python — cut prep time from ~3 hours per memo to under 30 minutes. necessity really is the mother of invention.
+investment memos/SQL/Dashboards
 
 <br/>
 
 **Fund Launch Partners** — _multi-sector PE_
 
-built LBO models for multifamily real estate and media deals. learned how GP/LP structures actually work in practice, not just in textbooks. spent a lot of time in Excel and came out the other side with genuine appreciation for a clean debt waterfall.
+built LBO models for multifamily real estate and media deals. learned how GP/LP structures actually work in practice, not just in textbooks. spent a lot of time in Excel.
 
 <br/>
 
-**Project Destined** — _real estate PE_
-
-early exposure to CRE underwriting and deal analysis. this is where the modeling fundamentals clicked.
 
 ---
 
@@ -178,14 +171,12 @@ i try to write about things i'm actually thinking about — markets, capital, AI
 ## off the clock
 
 ```
-hiking         →   trails reset my brain in a way nothing else does
-                   colorado is next. the enchantments (WA) are calling.
+hiking         →   loved it since i visited seattle.
 
 writing        →   substack. markets and musings. come disagree with me.
 
 pickleball     →   weekend warrior. competitive mode is always on.
 
-boba           →   a cornerstone of my personality at this point.
 ```
 
 ---
